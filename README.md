@@ -12,37 +12,42 @@ signed-in session.
 - **Edits safely.** ChatGPT types plan and custom-table values and adds or edits drivers. It always says exactly
   what will change, asks first, refuses locked plans, and re-checks the result.
 
-## Before you start (once)
-
-- Use the **ChatGPT desktop app**: Jirav runs in its built-in browser.
-- In ChatGPT, open **Settings › Browser** and turn on **Enable full CDP access**. The plugin needs it to read
-  Jirav's pages accurately. Then start a new chat.
-- The first time ChatGPT works in Jirav, it asks to allow developer tools access on Jirav's pages (app.jirav.com,
-  and signin.jirav.com while you sign in): allow it, or the plugin can't read Jirav.
-- Sign in to Jirav in ChatGPT's browser pane when it asks (again after ChatGPT restarts).
-
 ## Install
 
-**For a team (ChatGPT Business or Enterprise), by a workspace admin:**
+Step-by-step guide with videos: **[jirav-inc.github.io/chatgpt](https://jirav-inc.github.io/chatgpt/)**. In short, in
+the **ChatGPT desktop app**:
 
-1. Turn on two-factor authentication for your ChatGPT account if it isn't on yet (ChatGPT asks for it before
-   connecting GitHub; you'll sign in again afterwards).
-2. Open the **Admin console** → **Plugins** → **Marketplaces** → **Add** → **Import marketplace**, and enter
-   `https://github.com/Jirav-Inc/jirav-chatgpt-plugin`.
-3. Click **Continue to GitHub**, sign in and authorise the connection. The import lists one plugin, **jirav**.
+**In a ChatGPT workspace (Business or Enterprise)**
 
-Then each member opens **Plugins** → **Jirav** → **Install**, and restarts the ChatGPT app.
+1. A workspace admin adds Jirav once: in the workspace settings, **Marketplaces** → **Add** → **Import marketplace**,
+   Source `https://github.com/Jirav-Inc/jirav-chatgpt-plugin`, then **Continue**. Under **Plugins** → **Jirav**, the
+   installation policy decides who gets it: **Available** (each member installs it) or **Installed**.
+2. Each member opens **Plugins** → the **Jirav** tab → **jirav** → **Install plugin**.
+   Installed Jirav on your own before? **Plugins** → **Personal** → its **⋯** → **Uninstall**, so only the
+   workspace's copy is left.
 
-**On your own computer:** ask ChatGPT, in the desktop app:
+**On your own (personal account):** **Plugins** → **Add** → **Add a marketplace**, Source
+`Jirav-Inc/jirav-chatgpt-plugin`, **Add marketplace**; then click **+** next to **jirav** under **Personal**.
 
-> Install the Jirav plugin from https://github.com/Jirav-Inc/jirav-chatgpt-plugin as a local plugin on this
-> computer.
+## First use
 
-Then restart the ChatGPT app.
+- Use a **Work** chat: that's where Jirav works.
+- In ChatGPT, open **Settings › Browser** and, at the bottom under **Developer mode**, turn on **Enable full CDP
+  access** (ChatGPT marks it *Elevated risk*), then start a new chat. The plugin needs it to read Jirav's pages
+  accurately.
+- The first time ChatGPT works in Jirav, it asks to allow developer tools access on Jirav's pages (app.jirav.com,
+  and signin.jirav.com while you sign in): allow it, or the plugin can't read Jirav.
+- When ChatGPT asks, sign in to Jirav yourself in ChatGPT's browser (again after ChatGPT restarts).
+
+## Updates
+
+- **Workspace:** the workspace syncs Jirav from GitHub every day (an admin can press **Sync now** under Marketplaces),
+  and members' apps pick it up within minutes.
+- **On your own:** ChatGPT fetches the new version the next time the app starts.
 
 ## Try it
 
-Start a new chat and ask, for example: "In Jirav, what's forecast OpEx for next quarter?"
+Start a new Work chat and ask, for example: "In Jirav, what's forecast OpEx for next quarter?"
 
 ## Support
 
